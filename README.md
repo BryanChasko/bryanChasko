@@ -13,6 +13,23 @@ aws serverless · rust > python > typescript · remote rugged workflows · acces
   <img src=".github/divider.svg?v=1" alt="" width="800">
 </p>
 
+<table align="center">
+  <tr>
+    <td align="center" width="33%"><img src=".github/gallery/sdxl-cat.webp" alt="sdxl cat on a rainy ledge above a neon city" width="260"><br><a href="https://github.com/BryanChasko/llm-stability-sdxl-lab">sdxl on comfyui</a></td>
+    <td align="center" width="33%"><img src=".github/gallery/asl-fiona.webp" alt="fiona signing in blender" width="260"><br><a href="https://github.com/BryanChasko/blender-asl-cheremes-public">blender asl signing</a></td>
+    <td align="center" width="33%"><img src=".github/gallery/pumpkin-turntable.webp" alt="carved pumpkin turntable rendered in blender" width="260"><br><a href="https://github.com/BryanChasko/pumpkin-carve">headless blender pumpkin</a></td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src=".github/gallery/latrodectus-trio.webp" alt="three generated black widow studies on a navy ground" width="800"><br>
+  latrodectus bishopi, scored image generations
+</p>
+
+<p align="center">
+  <img src=".github/divider.svg?v=1" alt="" width="800">
+</p>
+
 **elsewhere**
 
 [bryanchasko.com](https://bryanChasko.com) | [aws articles on builder.aws.com](https://builder.aws.com/community/@bryanchasko) | [linkedin](https://www.linkedin.com/in/bryanchasko/) | [AWS User Group Cloud Del Norte (Far West Texas & New Mexico)](https://cloudDelNorte.org) | [ne3d boston blender](https://meetup.com/bostonblender)
