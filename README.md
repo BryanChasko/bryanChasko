@@ -13,21 +13,9 @@ aws serverless · rust > python > typescript · remote rugged workflows · acces
   <img src=".github/divider.svg?v=1" alt="" width="800">
 </p>
 
-i build software with ai helpers. my work lives in two github orgs.
-[heraldstack](https://github.com/heraldstack) holds the ai helpers i code with, plus the tools they share.
-[chasko-labs](https://github.com/chasko-labs) holds finished builds, each with a write-up of how it went.
-
-<p align="center">
-  <img src=".github/divider.svg?v=1" alt="" width="800">
-</p>
-
 **elsewhere**
 
-- [bryanchasko.com](https://bryanChasko.com)
-- [aws articles on builder.aws.com](https://builder.aws.com/community/@bryanchasko)
-- [linkedin](https://www.linkedin.com/in/bryanchasko/)
-- [cloud del norte](https://cloudDelNorte.org)
-- [ne3d boston blender](https://meetup.com/bostonblender)
+[bryanchasko.com](https://bryanChasko.com) | [aws articles on builder.aws.com](https://builder.aws.com/community/@bryanchasko) | [linkedin](https://www.linkedin.com/in/bryanchasko/) | [AWS User Group Cloud Del Norte (Far West Texas & New Mexico)](https://cloudDelNorte.org) | [ne3d boston blender](https://meetup.com/bostonblender)
 
 <p align="center">
   <img src=".github/divider.svg?v=1" alt="" width="800">
@@ -42,13 +30,9 @@ i build software with ai helpers. my work lives in two github orgs.
 - [llm-meta-muse-ember-buddy-loop](https://github.com/chasko-labs/llm-meta-muse-ember-buddy-loop): 1,001 cat photos to steady loras
 - [llm-meta-muse-code-handbook](https://github.com/chasko-labs/llm-meta-muse-code-handbook): field notes for muse spark, glimmer, muse code cli
 
-naming: `llm-<maker>-<model>-<project>`.
-
 <p align="center">
   <img src=".github/divider.svg?v=1" alt="" width="800">
 </p>
-
-**apps**
 
 - [jitsi at $0.24/month](https://github.com/chasko-labs/jitsi-video-hosting): aws-diy-hosted video at near-zero idle cost
 - [blender-asl-cheremes-public](https://github.com/BryanChasko/blender-asl-cheremes-public): signing game characters, 158-sign asl dictionary
