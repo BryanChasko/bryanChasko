@@ -1,73 +1,53 @@
-<svg viewBox="0 0 800 80" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 800 80" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="^.^$ hello, friend, then: simplify, study, map, retrace, shift, split, solve backwards">
   <defs>
     <style>
-      @keyframes flicker {
-        0%, 100% { opacity: 1; }
-        3% { opacity: 0.96; }
-        6% { opacity: 1; }
-        42% { opacity: 0.98; }
-        44% { opacity: 0.94; }
-        46% { opacity: 1; }
-        80% { opacity: 0.97; }
+      text { font-family: 'Courier New', monospace; font-weight: bold; }
+      @keyframes show { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes fade-black {
+        0%, 80% { opacity: 1; transform: translate(0,0); }
+        84% { opacity: 0.6; transform: translate(3px,0); }
+        88% { opacity: 0.15; transform: translate(-3px,1px); }
+        92% { opacity: 0.5; transform: translate(2px,0); }
+        100% { opacity: 0; transform: translate(0,0); }
       }
-      @keyframes blink {
-        0%, 49% { opacity: 1; }
-        50%, 100% { opacity: 0; }
-      }
-      @keyframes glitch-2x {
-        0%, 78% { transform: translate(0,0); opacity: 1; }
-        80% { transform: translate(2px,0); opacity: 0.7; }
-        81% { transform: translate(-3px,1px); opacity: 0.2; }
-        82% { transform: translate(1px,-1px); opacity: 0.8; }
-        83% { transform: translate(-2px,0); opacity: 0.1; }
-        84% { transform: translate(3px,1px); opacity: 0.6; }
-        85%, 100% { opacity: 0; transform: translate(0,0); }
-      }
-      .screen {
-        animation: flicker 0.2s steps(1) 20s,
-                   glitch-2x 10s ease-in-out 2;
-        animation-fill-mode: forwards;
-      }
-      .cursor { animation: blink 0.7s steps(1) 20s; animation-fill-mode: forwards; }
+      @keyframes rise { from { opacity: 0; } to { opacity: 0.95; } }
+      @keyframes glow { 0%, 100% { opacity: 0.8; } 50% { opacity: 1; } }
+      .hello { opacity: 0; animation: show 0.01s 0.5s forwards, fade-black 1.4s 6.2s forwards; }
+      .cursor { animation: blink 0.7s steps(1) 1s 8; }
+      .w { opacity: 0; font-size: 18px; fill: #00ff41; animation: rise 0.8s ease-out forwards; }
+      .words { animation: glow 5s ease-in-out 11s infinite; }
     </style>
     <pattern id="scan" patternUnits="userSpaceOnUse" width="800" height="4">
       <rect width="800" height="2" fill="transparent"/>
       <rect y="2" width="800" height="2" fill="#000" opacity="0.12"/>
     </pattern>
-    <clipPath id="reveal">
-      <rect x="0" y="0" width="0" height="30">
-        <animate attributeName="width" values="0;0;0;0;14;28;42;56;70;84;98;112;126;140;154;168;182;182;182;182;182;182;182;182;182;182;182;182;182;182;182" dur="10s" repeatCount="2" fill="freeze" calcMode="discrete"/>
-      </rect>
-    </clipPath>
+    <clipPath id="reveal"><rect x="378" y="0" width="0" height="80"><animate attributeName="width" from="0" to="190" dur="1.6s" begin="1s" calcMode="discrete" values="0;14;28;42;56;70;84;98;112;126;140;154;168;190" fill="freeze"/></rect></clipPath>
   </defs>
-
-  <!-- black screen -->
   <rect width="800" height="80" fill="#0a0a0a"/>
   <rect width="800" height="80" fill="#001a00" opacity="0.2"/>
+  <rect width="800" height="80" fill="url(#scan)"/>
 
-  <g class="screen">
-    <!-- scanlines -->
-    <rect width="800" height="80" fill="url(#scan)"/>
-
-    <!-- prompt -->
-    <text x="310" y="47" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00e5ff" opacity="0.95" letter-spacing="1">
-      ^.^$
-      <animate attributeName="opacity" values="0;0;0;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1" dur="10s" repeatCount="2" fill="freeze" calcMode="discrete"/>
-    </text>
-
-    <!-- typed text -->
-    <g clip-path="url(#reveal)" transform="translate(378,27)">
-      <text x="0" y="20" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00ff41" letter-spacing="1">hello, friend</text>
+  <g class="hello">
+    <text x="310" y="47" font-size="22" fill="#00e5ff" opacity="0.95" letter-spacing="1">^.^$</text>
+    <g clip-path="url(#reveal)">
+      <text x="378" y="47" font-size="22" fill="#00ff41" letter-spacing="1">hello, friend</text>
     </g>
-
-    <!-- cursor -->
-    <rect class="cursor" y="30" width="13" height="22" rx="1" fill="#00ff41" opacity="0.9">
-      <animate attributeName="x" values="378;378;378;378;392;406;420;434;448;462;476;490;504;518;532;546;560;560;560;560;560;560;560;560;560;560;560;560;560;560;560" dur="10s" repeatCount="2" fill="freeze" calcMode="discrete"/>
-      <animate attributeName="opacity" values="0;0;0;0.9;0.9;0.9;0.9;0.9;0.9;0.9;0.9;0.9;0.9;0.9;0.9;0.9;0.9;0.9;0.9;0;0;0;0;0;0;0;0;0;0;0;0" dur="10s" repeatCount="2" fill="freeze" calcMode="discrete"/>
+    <rect class="cursor" x="378" y="30" width="13" height="22" rx="1" fill="#00ff41" opacity="0">
+      <animate attributeName="x" values="378;392;406;420;434;448;462;476;490;504;518;532;546;560" dur="1.6s" begin="1s" calcMode="discrete" fill="freeze"/>
     </rect>
-
-    <!-- phosphor bleed -->
-    <rect x="0" y="0" width="800" height="1" fill="#00ff41" opacity="0.04"/>
-    <rect x="0" y="79" width="800" height="1" fill="#00ff41" opacity="0.04"/>
   </g>
+
+  <g class="words">
+    <text class="w" style="animation-delay:7.60s" x="43.6" y="47" xml:space="preserve">simplify</text>
+    <text class="w" style="animation-delay:8.05s" x="140.8" y="47" xml:space="preserve">| study</text>
+    <text class="w" style="animation-delay:8.50s" x="227.2" y="47" xml:space="preserve">| map</text>
+    <text class="w" style="animation-delay:8.95s" x="292.0" y="47" xml:space="preserve">| retrace</text>
+    <text class="w" style="animation-delay:9.40s" x="400.0" y="47" xml:space="preserve">| shift</text>
+    <text class="w" style="animation-delay:9.85s" x="486.4" y="47" xml:space="preserve">| split</text>
+    <text class="w" style="animation-delay:10.30s" x="572.8" y="47" xml:space="preserve">| solve backwards</text>
+  </g>
+
+  <rect x="0" y="0" width="800" height="1" fill="#00ff41" opacity="0.04"/>
+  <rect x="0" y="79" width="800" height="1" fill="#00ff41" opacity="0.04"/>
 </svg>
