@@ -1,4 +1,8 @@
 <p align="center">
+  <img src=".github/logo.webp" alt="^.^ logo on a crt screen" width="120">
+</p>
+
+<p align="center">
   <img src=".github/hero.svg?v=4" alt="^.^$ hello, friend. simplify, study, map, retrace, shift, split, solve backwards" width="800">
 </p>
 
@@ -13,32 +17,48 @@ aws serverless · rust > python > typescript · remote rugged workflows · acces
   <img src=".github/divider.svg?v=1" alt="" width="800">
 </p>
 
+<p align="center">
+  <img src=".github/h-renders.svg?v=1" alt="ls renders" width="800">
+</p>
+
 <table align="center">
   <tr>
-    <td align="center" width="33%"><img src=".github/gallery/sdxl-cat.webp" alt="sdxl cat on a rainy ledge above a neon city" width="260"><br><a href="https://github.com/BryanChasko/llm-stability-sdxl-lab">sdxl on comfyui</a></td>
-    <td align="center" width="33%"><img src=".github/gallery/asl-fiona.webp" alt="fiona signing in blender" width="260"><br><a href="https://github.com/BryanChasko/blender-asl-cheremes-public">blender asl signing</a></td>
-    <td align="center" width="33%"><img src=".github/gallery/pumpkin-turntable.webp" alt="carved pumpkin turntable rendered in blender" width="260"><br><a href="https://github.com/BryanChasko/pumpkin-carve">headless blender pumpkin</a></td>
+    <td align="center" width="50%"><img src=".github/gallery/snowfall.webp" alt="hexagonal snowflake turning over a snow bank on a crt screen" width="390"><br><a href="https://github.com/BryanChasko/pumpkin-carve">headless blender snowfall</a></td>
+    <td align="center" width="50%"><img src=".github/gallery/fiona-hello.webp" alt="fiona signing hello on a crt screen" width="390"><br><a href="https://github.com/BryanChasko/blender-asl-cheremes-public">fiona signs hello</a></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"><img src=".github/gallery/buddy-rain.webp" alt="buddy the cat on a rainy ledge, neon windows twinkling" width="640"><br><a href="https://github.com/BryanChasko/llm-stability-sdxl-lab">buddy in the rain, sdxl</a></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"><img src=".github/gallery/snowpeople.webp" alt="five snowpeople in scarves on a snowy night street" width="640"><br><a href="https://github.com/chasko-labs/llm-meta-muse-ember-pet-pipeline">snowpeople, scored 38 of 40 by meta muse ember</a></td>
   </tr>
 </table>
 
 <p align="center">
-  <img src=".github/gallery/latrodectus-trio.webp" alt="three generated black widow studies on a navy ground" width="800"><br>
-  latrodectus bishopi, scored image generations
+  <img src=".github/divider.svg?v=1" alt="" width="800">
+</p>
+
+<p align="center">
+  <img src=".github/h-elsewhere.svg?v=1" alt="cat elsewhere" width="800">
+</p>
+
+<p align="center">
+  <a href="https://bryanChasko.com"><img src=".github/links/site.svg?v=2" alt="bryanchasko.com" height="32"></a> |
+  <a href="https://builder.aws.com/community/@bryanchasko"><img src=".github/links/aws.svg?v=2" alt="aws articles" height="32"></a> |
+  <a href="https://www.linkedin.com/in/bryanchasko/"><img src=".github/links/linkedin.svg?v=2" alt="linkedin" height="32"></a> |
+  <a href="https://cloudDelNorte.org"><img src=".github/links/cdn.svg?v=2" alt="AWS User Group Cloud Del Norte (Far West Texas & New Mexico)" height="32"></a> |
+  <a href="https://meetup.com/bostonblender"><img src=".github/links/ne3d.svg?v=2" alt="ne3d boston blender" height="32"></a>
 </p>
 
 <p align="center">
   <img src=".github/divider.svg?v=1" alt="" width="800">
 </p>
 
-**elsewhere**
-
-[bryanchasko.com](https://bryanChasko.com) | [aws articles on builder.aws.com](https://builder.aws.com/community/@bryanchasko) | [linkedin](https://www.linkedin.com/in/bryanchasko/) | [AWS User Group Cloud Del Norte (Far West Texas & New Mexico)](https://cloudDelNorte.org) | [ne3d boston blender](https://meetup.com/bostonblender)
-
 <p align="center">
-  <img src=".github/divider.svg?v=1" alt="" width="800">
+  <img src=".github/h-labs.svg?v=1" alt="ls model labs" width="800">
 </p>
 
-**model labs** — small tasks, measured cost, committed run logs
+small tasks, measured cost, committed run logs
 
 - [llm-amazon-ergo](https://github.com/BryanChasko/llm-amazon-ergo): amazon ergo open weights, agent jobs in cents
 - [llm-meta-muse-spark-open](https://github.com/BryanChasko/llm-meta-muse-spark-open): meta muse spark open, same lab shape

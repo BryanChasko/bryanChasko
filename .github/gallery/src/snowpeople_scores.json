@@ -1,0 +1,170 @@
+[
+  {
+    "seed": 1213001,
+    "model": "muse-ember-1.0",
+    "usage": {
+      "completion_tokens": 628,
+      "prompt_tokens": 561,
+      "total_tokens": 1189,
+      "completion_tokens_details": {
+        "reasoning_tokens": 576
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "anatomy": 9,
+    "composition": 9,
+    "winter": 10,
+    "artifacts": 9,
+    "note": "Four clean, cozy snowmen in a snowy night street remain clear and readable at banner size.",
+    "total": 37
+  },
+  {
+    "seed": 1213002,
+    "model": "muse-ember-1.0",
+    "usage": {
+      "completion_tokens": 456,
+      "prompt_tokens": 561,
+      "total_tokens": 1017,
+      "completion_tokens_details": {
+        "reasoning_tokens": 403
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "anatomy": 9,
+    "composition": 9,
+    "winter": 10,
+    "artifacts": 9,
+    "note": "Four cheerful snowmen in a cozy snowy night street read clearly and cleanly as a banner.",
+    "total": 37
+  },
+  {
+    "seed": 1213003,
+    "model": "muse-ember-1.0",
+    "usage": {
+      "completion_tokens": 771,
+      "prompt_tokens": 561,
+      "total_tokens": 1332,
+      "completion_tokens_details": {
+        "reasoning_tokens": 720
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "anatomy": 9,
+    "composition": 9,
+    "winter": 10,
+    "artifacts": 9,
+    "note": "Clean, cozy snowmen with clear faces and no glitches, highly readable as a banner.",
+    "total": 37
+  },
+  {
+    "seed": 1213004,
+    "model": "muse-ember-1.0",
+    "usage": {
+      "completion_tokens": 599,
+      "prompt_tokens": 561,
+      "total_tokens": 1160,
+      "completion_tokens_details": {
+        "reasoning_tokens": 548
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "anatomy": 9,
+    "composition": 9,
+    "winter": 10,
+    "artifacts": 9,
+    "note": "Four clean snowmen in a cozy snowy village read clearly and warmly at small size.",
+    "total": 37
+  },
+  {
+    "seed": 1213005,
+    "model": "muse-ember-1.0",
+    "usage": {
+      "completion_tokens": 588,
+      "prompt_tokens": 561,
+      "total_tokens": 1149,
+      "completion_tokens_details": {
+        "reasoning_tokens": 539
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "anatomy": 9,
+    "composition": 10,
+    "winter": 10,
+    "artifacts": 9,
+    "note": "Five clean snowmen in a cozy snowy night street read clearly at small size.",
+    "total": 38
+  },
+  {
+    "seed": 1213006,
+    "model": "muse-ember-1.0",
+    "usage": {
+      "completion_tokens": 510,
+      "prompt_tokens": 561,
+      "total_tokens": 1071,
+      "completion_tokens_details": {
+        "reasoning_tokens": 457
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "anatomy": 9,
+    "composition": 9,
+    "winter": 10,
+    "artifacts": 9,
+    "note": "Four clean snowmen stand out clearly in a cozy, snowy night street with no visible glitches.",
+    "total": 37
+  },
+  {
+    "seed": 1213007,
+    "model": "muse-ember-1.0",
+    "usage": {
+      "completion_tokens": 492,
+      "prompt_tokens": 561,
+      "total_tokens": 1053,
+      "completion_tokens_details": {
+        "reasoning_tokens": 443
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "anatomy": 10,
+    "composition": 9,
+    "winter": 10,
+    "artifacts": 9,
+    "note": "Four clean snowmen in a cozy snowy night street read well as a banner.",
+    "total": 38
+  },
+  {
+    "seed": 1213008,
+    "model": "muse-ember-1.0",
+    "usage": {
+      "completion_tokens": 709,
+      "prompt_tokens": 561,
+      "total_tokens": 1270,
+      "completion_tokens_details": {
+        "reasoning_tokens": 658
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "anatomy": 9,
+    "composition": 9,
+    "winter": 10,
+    "artifacts": 9,
+    "note": "Four clean smiling snowmen in a cozy snowy night street read clearly even at small size.",
+    "total": 37
+  }
+]

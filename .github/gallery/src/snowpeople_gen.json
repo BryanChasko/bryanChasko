@@ -1,0 +1,49 @@
+{
+  "positive": "three cheerful snowmen on a snowy rooftop at night, a neon blue alleyway glowing behind them, gentle snowfall, coal eyes, carrot noses, knit scarves in teal and lavender, cozy anime illustration, soft rim light, clean shapes",
+  "negative": "text, letters, watermark, logo, extra limbs, deformed, blurry, photo",
+  "preset": {
+    "ckpt": "DreamShaperXL_Turbo_V2.safetensors",
+    "sampler": "euler",
+    "scheduler": "normal",
+    "steps": 8,
+    "cfg": 2.0,
+    "denoise": 1.0,
+    "width": 1344,
+    "height": 768
+  },
+  "graph": "sdxl_lab.workflow.build_txt2img_graph",
+  "runs": [
+    {
+      "seed": 1213001,
+      "file": "sp-1213001.png"
+    },
+    {
+      "seed": 1213002,
+      "file": "sp-1213002.png"
+    },
+    {
+      "seed": 1213003,
+      "file": "sp-1213003.png"
+    },
+    {
+      "seed": 1213004,
+      "file": "sp-1213004.png"
+    },
+    {
+      "seed": 1213005,
+      "file": "sp-1213005.png"
+    },
+    {
+      "seed": 1213006,
+      "file": "sp-1213006.png"
+    },
+    {
+      "seed": 1213007,
+      "file": "sp-1213007.png"
+    },
+    {
+      "seed": 1213008,
+      "file": "sp-1213008.png"
+    }
+  ]
+}
