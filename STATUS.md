@@ -7,3 +7,4 @@
 - avatar: .github/avatar.gif is the animated avatar. github has no api for the profile picture, so it is uploaded by hand at github.com/settings/profile
 - unreferenced, kept (not agent-made): .github/hardware.svg, status.svg, logout.svg. the readme now ends with one text status line
 - link colors: github strips css from readmes, so link hue, hover glow and visited color stay github's own. links carry a persistent underline via <ins>
+- 2026-12-14: whoami line trimmed (pr 13). scratch dir ~/work-tmp (94 MB of render checks for this readme) removed by build-lead
