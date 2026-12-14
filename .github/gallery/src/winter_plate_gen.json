@@ -1,0 +1,15 @@
+{
+  "positive": "winter evening background plate, snowy pine trees at the edge of a quiet village, warm string lights softly out of focus, gentle snowfall, deep blue dusk sky, soft painterly illustration, shallow depth of field, empty scene",
+  "negative": "people, person, figure, animal, text, letters, watermark, logo, frame",
+  "preset": {
+    "ckpt": "DreamShaperXL_Turbo_V2.safetensors",
+    "sampler": "euler",
+    "scheduler": "normal",
+    "steps": 8,
+    "cfg": 2.0,
+    "denoise": 1.0,
+    "width": 1344,
+    "height": 768
+  },
+  "seeds": [1214001, 1214002, 1214003, 1214004]
+}
