@@ -5,7 +5,7 @@
 <details>
 <summary><code>$ whoami</code></summary>
 
-aws serverless · rust > python > typescript · remote rugged workflows · accessible systems
+aws serverless · rust > python > typescript · accessible systems
 
 </details>
 
