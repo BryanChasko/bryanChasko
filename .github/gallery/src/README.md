@@ -11,5 +11,3 @@ every webp in `../` is rebuilt from these scripts. last step is always `crt.py`.
 | ../avatar.gif    | github avatar, ink on paper                                  | `avatar_gif.py` (paper grain, embossed ink, circling light, 20 frames)                      |
 
 scores: `snowpeople_scores.json`, meta muse ember 1.1, four fields of 10. pick: seed 1213003 (tied 38 with 1213004, lower seed wins).
-
-link buttons: `buttons.py` writes every svg in `../../links/` in one green at 17px.
