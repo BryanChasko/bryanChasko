@@ -1,7 +1,8 @@
 import numpy as np, math, random
 from PIL import Image, ImageFilter
 from scipy import ndimage
-src=Image.open("sp-1213005.png").convert("RGB")
+import sys
+src=Image.open(sys.argv[1]).convert("RGB")
 W,H=800,457
 base=np.asarray(src.resize((W,H),Image.LANCZOS)).astype(np.float32)/255
 lum=base.max(axis=2)

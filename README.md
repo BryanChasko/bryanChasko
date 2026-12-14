@@ -30,7 +30,7 @@ aws serverless · rust > python > typescript · remote rugged workflows · acces
     <td align="center" colspan="2"><img src=".github/gallery/buddy-rain.webp" alt="buddy the cat on a rainy ledge, neon windows twinkling" width="640"><br><a href="https://github.com/BryanChasko/llm-stability-sdxl-lab">buddy in the rain, sdxl</a></td>
   </tr>
   <tr>
-    <td align="center" colspan="2"><img src=".github/gallery/snowpeople.webp" alt="five snowpeople in scarves on a snowy night street" width="640"><br><a href="https://github.com/chasko-labs/llm-meta-muse-ember-pet-pipeline">snowpeople, scored 38 of 40 by meta muse ember</a></td>
+    <td align="center" colspan="2"><img src=".github/gallery/snowpeople.webp" alt="four snowpeople in scarves on a snowy night street" width="640"><br><a href="https://github.com/chasko-labs/llm-meta-muse-ember-pet-pipeline">snowpeople, scored 38 of 40 by meta muse ember 1.1</a></td>
   </tr>
 </table>
 
