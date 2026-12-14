@@ -1,12 +1,12 @@
-<svg viewBox="0 0 159 32" width="159" height="32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="aws articles">
+<svg viewBox="0 0 192 38" width="192" height="38" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="aws articles">
   <defs>
     <style>
-      @keyframes glow { 0%,100% { opacity: 0.78; } 50% { opacity: 1; } }
+      @keyframes glow { 0%,100% { opacity: 0.86; } 50% { opacity: 1; } }
       .t { animation: glow 3.6s ease-in-out infinite; }
     </style>
-    <pattern id="s" patternUnits="userSpaceOnUse" width="159" height="3"><rect y="2" width="159" height="1" fill="#000" opacity="0.35"/></pattern>
+    <pattern id="s" patternUnits="userSpaceOnUse" width="192" height="3"><rect y="2" width="192" height="1" fill="#000" opacity="0.3"/></pattern>
   </defs>
-  <rect x="1" y="1" width="157" height="30" rx="5" fill="#0a0a0a" stroke="#00ff41" stroke-opacity="0.55"/>
-  <text class="t" x="79.5" y="21" font-family="'Courier New',monospace" font-size="14" font-weight="bold" fill="#00ff41" text-anchor="middle">[ aws articles ]</text>
-  <rect x="1" y="1" width="157" height="30" rx="5" fill="url(#s)"/>
+  <rect x="1" y="1" width="190" height="36" rx="6" fill="#0a0a0a" stroke="#39ff6a" stroke-opacity="0.6"/>
+  <text class="t" x="96.0" y="25.0" font-family="'Courier New',monospace" font-size="17" font-weight="bold" fill="#39ff6a" text-anchor="middle">[ aws articles ]</text>
+  <rect x="1" y="1" width="190" height="36" rx="6" fill="url(#s)"/>
 </svg>

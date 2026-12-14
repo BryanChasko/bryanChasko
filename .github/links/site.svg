@@ -1,12 +1,12 @@
-<svg viewBox="0 0 184 32" width="184" height="32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="bryanchasko.com">
+<svg viewBox="0 0 222 38" width="222" height="38" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="bryanchasko.com">
   <defs>
     <style>
-      @keyframes glow { 0%,100% { opacity: 0.78; } 50% { opacity: 1; } }
+      @keyframes glow { 0%,100% { opacity: 0.86; } 50% { opacity: 1; } }
       .t { animation: glow 3.6s ease-in-out infinite; }
     </style>
-    <pattern id="s" patternUnits="userSpaceOnUse" width="184" height="3"><rect y="2" width="184" height="1" fill="#000" opacity="0.35"/></pattern>
+    <pattern id="s" patternUnits="userSpaceOnUse" width="222" height="3"><rect y="2" width="222" height="1" fill="#000" opacity="0.3"/></pattern>
   </defs>
-  <rect x="1" y="1" width="182" height="30" rx="5" fill="#0a0a0a" stroke="#00e5ff" stroke-opacity="0.55"/>
-  <text class="t" x="92.0" y="21" font-family="'Courier New',monospace" font-size="14" font-weight="bold" fill="#00e5ff" text-anchor="middle">[ bryanchasko.com ]</text>
-  <rect x="1" y="1" width="182" height="30" rx="5" fill="url(#s)"/>
+  <rect x="1" y="1" width="220" height="36" rx="6" fill="#0a0a0a" stroke="#39ff6a" stroke-opacity="0.6"/>
+  <text class="t" x="111.0" y="25.0" font-family="'Courier New',monospace" font-size="17" font-weight="bold" fill="#39ff6a" text-anchor="middle">[ bryanchasko.com ]</text>
+  <rect x="1" y="1" width="220" height="36" rx="6" fill="url(#s)"/>
 </svg>
